@@ -191,6 +191,90 @@
     padding-bottom: var(--space-section-y);
   }
 
+  .surface-panel {
+    @apply rounded-sm p-6 md:p-8;
+    border: 1px solid var(--color-border);
+    background: linear-gradient(
+      165deg,
+      color-mix(in srgb, var(--color-elevated) 92%, var(--color-accent) 8%) 0%,
+      var(--color-base) 100%
+    );
+  }
+
+  .work-card {
+    @apply overflow-hidden rounded-sm;
+    border: 1px solid var(--color-border);
+    box-shadow:
+      0 0 0 1px color-mix(in srgb, var(--color-text-primary) 3%, transparent),
+      0 24px 48px -32px rgba(0, 0, 0, 0.85);
+    transition:
+      border-color 0.45s ease,
+      box-shadow 0.45s ease,
+      transform 0.45s ease;
+  }
+
+  .work-card:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 40%, var(--color-border));
+    box-shadow:
+      0 0 0 1px color-mix(in srgb, var(--color-accent) 20%, transparent),
+      0 28px 56px -24px rgba(0, 0, 0, 0.9);
+    transform: translateY(-2px);
+  }
+
+  .chip-link {
+    @apply inline-flex items-center gap-2 rounded-sm px-4 py-2.5 font-body text-[10px] uppercase tracking-[0.18em] transition-[border-color,color,background-color] duration-300;
+    border: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    background-color: color-mix(in srgb, var(--color-elevated) 60%, transparent);
+  }
+
+  .chip-link:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-border));
+    color: var(--color-text-primary);
+    background-color: color-mix(in srgb, var(--color-accent) 8%, var(--color-elevated));
+  }
+
+  .pillar-chip {
+    @apply rounded-sm px-4 py-2 font-body text-[10px] uppercase tracking-[0.16em];
+    border: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    background-color: color-mix(in srgb, var(--color-elevated) 50%, transparent);
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+
+  .pillar-chip:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+    color: var(--color-text-primary);
+  }
+
+  .stat-block .stat-value {
+    @apply font-display text-3xl md:text-4xl;
+    color: var(--color-accent-soft);
+  }
+
+  .grain-subtle {
+    @apply pointer-events-none absolute inset-0 opacity-[0.14];
+  }
+
+  .modal-frame {
+    @apply overflow-hidden rounded-sm;
+    border: 1px solid color-mix(in srgb, var(--color-accent) 25%, var(--color-border));
+    box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.85);
+  }
+
+  .nav-cta {
+    @apply rounded-sm px-4 py-2 font-body text-[10px] uppercase tracking-[0.2em] transition-[background-color,border-color] duration-300;
+    border: 1px solid color-mix(in srgb, var(--color-accent) 55%, transparent);
+    background-color: color-mix(in srgb, var(--color-accent) 12%, transparent);
+    color: var(--color-accent);
+  }
+
+  .nav-cta:hover {
+    background-color: color-mix(in srgb, var(--color-accent) 22%, transparent);
+    border-color: var(--color-accent);
+    color: var(--color-accent-soft);
+  }
+
   @keyframes scroll-hint {
     0%,
     100% {

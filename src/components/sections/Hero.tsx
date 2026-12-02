@@ -62,6 +62,7 @@ export function Hero() {
   return (
     <section ref={sectionRef} className="hero relative h-screen min-h-[100svh] overflow-hidden bg-base">
       <div ref={glowRef} className="pointer-events-none absolute inset-0 glow-hero will-change-transform" />
+      <div className="tour-film-grain grain-subtle" aria-hidden />
 
       <div ref={imageRef} className="absolute inset-0 will-change-transform">
         <img
@@ -69,8 +70,8 @@ export function Hero() {
           alt="Trang Tran — Professional Hair Stylist"
           className="h-full w-full object-cover object-[center_20%] opacity-90"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/80 via-zinc-950/20 to-zinc-950/60" />
-        <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent to-zinc-950/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-zinc-950/85 via-zinc-950/25 to-zinc-950/55" />
+        <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-zinc-950/35" />
       </div>
 
       <div

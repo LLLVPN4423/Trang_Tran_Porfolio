@@ -108,7 +108,7 @@ export function Lookbook() {
       ) : (
         <div
           ref={stageRef}
-          className="lookbook-stage relative flex min-h-[100svh] items-center overflow-hidden bg-base md:min-h-[85vh]"
+          className="lookbook-stage relative flex min-h-[100svh] items-center overflow-hidden bg-elevated md:min-h-[85vh]"
         >
           <div className="w-full overflow-hidden">
             <div

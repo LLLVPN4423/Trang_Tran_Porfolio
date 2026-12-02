@@ -11,13 +11,19 @@ export function BookingForm() {
   }
 
   return (
-    <div className="space-y-6">
-      <p className="font-body text-base leading-relaxed text-zinc-400">
-        {t({ en: 'Book your appointment online through our dedicated booking system.', vi: 'Đặt lịch hẹn trực tuyến qua hệ thống đặt lịch chuyên dụng của chúng tôi.' })}
+    <div className="surface-panel space-y-6">
+      <p className="section-lead text-sm md:text-base">
+        {t({
+          en: 'Book your appointment online through our dedicated booking system.',
+          vi: 'Đặt lịch hẹn trực tuyến qua hệ thống đặt lịch chuyên dụng của chúng tôi.',
+        })}
       </p>
       <button type="button" onClick={handleBookNow} className="btn-primary w-full md:w-auto">
         {t(content.contact.cta)}
       </button>
+      <p className="font-body text-xs text-muted">
+        {t({ en: 'Opens booking site in a new tab.', vi: 'Mở trang đặt lịch ở tab mới.' })}
+      </p>
     </div>
   )
 }
@@ -35,7 +41,7 @@ export function ContactInfo() {
         <Phone size={18} className="mt-1 shrink-0 text-zinc-500" />
         <div>
           <p className="font-body text-xs uppercase tracking-[0.2em] text-zinc-500">Hotline</p>
-          <p className="mt-1 font-display text-2xl text-zinc-200">
+          <p className="mt-1 font-display text-2xl text-accent-soft md:text-3xl">
             {contact.phone.replace(/(\d{3})(\d{3})(\d{4})/, '$1 $2 $3')}
           </p>
         </div>

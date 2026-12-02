@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
+import { useLenisScroll } from './useLenisScroll'
 
 const DEFAULT_IDS = ['about', 'tour', 'work', 'contact']
 
 /** Which in-page section is currently dominant in the viewport. */
 export function useActiveSection(sectionIds: string[] = DEFAULT_IDS) {
   const [activeId, setActiveId] = useState<string | null>(null)
+  const scrollY = useLenisScroll()
 
   useEffect(() => {
     const elements = sectionIds
@@ -29,5 +31,6 @@ export function useActiveSection(sectionIds: string[] = DEFAULT_IDS) {
     return () => observer.disconnect()
   }, [sectionIds])
 
+  if (scrollY < 120) return null
   return activeId
 }

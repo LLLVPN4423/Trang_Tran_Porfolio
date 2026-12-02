@@ -26,10 +26,7 @@ export function SocialLinks({ links, showReserved = true, variant = 'contact' }:
   const infoLinks = links.filter((link) => !link.url && link.text)
   const reservedLinks = links.filter((link) => !link.url && !link.text)
 
-  const linkClass =
-    variant === 'footer'
-      ? 'inline-flex items-center gap-2 font-body text-xs uppercase tracking-[0.15em] text-zinc-500 transition-colors hover:text-zinc-300'
-      : 'inline-flex items-center gap-2 border border-zinc-700 px-5 py-3 font-body text-xs uppercase tracking-[0.2em] text-zinc-400 transition-colors hover:border-zinc-500 hover:text-zinc-200'
+  const linkClass = variant === 'footer' ? 'chip-link text-[11px]' : 'chip-link px-5 py-3 text-[10px] tracking-[0.2em]'
 
   const reservedClass =
     'inline-flex items-center gap-2 border border-dashed border-zinc-800 px-5 py-3 font-body text-xs uppercase tracking-[0.15em] text-zinc-600'

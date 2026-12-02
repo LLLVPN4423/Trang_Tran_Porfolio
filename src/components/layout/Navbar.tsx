@@ -64,12 +64,17 @@ export function Navbar() {
           </span>
         </button>
 
-        <div className="hidden items-center gap-10 md:flex">
-          {content.nav.map((item) => (
-            <button key={item.id} type="button" onClick={() => scrollTo(item.id)} className={navLinkClass(item.id)}>
-              {t(item.label)}
-            </button>
-          ))}
+        <div className="hidden items-center gap-8 md:flex">
+          {content.nav
+            .filter((item) => item.id !== 'contact')
+            .map((item) => (
+              <button key={item.id} type="button" onClick={() => scrollTo(item.id)} className={navLinkClass(item.id)}>
+                {t(item.label)}
+              </button>
+            ))}
+          <button type="button" onClick={() => scrollTo('contact')} className="nav-cta">
+            {t(content.contact.cta)}
+          </button>
           <LanguageToggle />
         </div>
 
@@ -97,7 +102,7 @@ export function Navbar() {
                 onClick={() => scrollTo(item.id)}
                 className={`rounded-sm px-2 py-3 text-left font-body text-sm uppercase tracking-[0.2em] ${
                   activeSection === item.id ? 'text-accent' : 'text-zinc-300'
-                }`}
+                } ${item.id === 'contact' ? 'mt-2 border border-subtle text-accent' : ''}`}
               >
                 {t(item.label)}
               </button>
