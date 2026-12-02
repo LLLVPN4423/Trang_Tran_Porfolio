@@ -17,7 +17,7 @@ Ghi **ngắn gọn** mỗi lần agent/user thay đổi có ý nghĩa. Mục m�
 ### 2026-12-02 — Premium UI pass (design system, nav, motion)
 - **Việc làm:** Hệ thống typography/spacing (`section-title`, `btn-primary`, …); Lenis-aware scroll + active nav; thanh tiến độ; hero intro; CTA vàng → gold accent; gỡ `framer-motion`.
 - **File:** `index.css`, `Navbar.tsx`, `SectionWrapper.tsx`, `Hero.tsx`, `Footer.tsx`, `ScrollReveal.tsx`, hooks mới, `App.tsx`, sections About/Contact/Lookbook/SalonTour, `BookingForm`, `LanguageToggle`, `package.json`
-- **Deploy/commit:** pending push with user request
+- **Deploy/commit:** `0a1f81d` (pushed `main`)
 - **Ghi chú:** Build `npm run build` OK.
 
 ### 2026-11-05 — Thêm AGENTS.md + quy trình changelog
