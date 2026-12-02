@@ -8,12 +8,14 @@ import { Contact } from './components/sections/Contact'
 import { LanguageProvider } from './context/LanguageContext'
 import { SmoothScrollProvider } from './components/layout/SmoothScrollProvider'
 import { useScrollTriggerRefresh } from './hooks/useScrollTriggerRefresh'
+import { ScrollProgress } from './components/ui/ScrollProgress'
 
 function AppContent() {
   useScrollTriggerRefresh()
 
   return (
     <>
+      <ScrollProgress />
       <Navbar />
       <main className="bg-base">
         <Hero />

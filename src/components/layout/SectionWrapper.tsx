@@ -24,14 +24,22 @@ export function SectionWrapper({
   return (
     <section
       id={id}
-      className={`relative px-6 py-24 md:px-12 md:py-32 lg:px-20 ${
+      className={`relative px-6 py-section md:px-12 lg:px-20 ${
         elevated ? 'bg-elevated' : 'bg-base'
-      } text-zinc-300 ${className}`}
+      } ${className}`}
     >
       <div className="mx-auto max-w-7xl">
-        <div className="mb-12 flex items-end justify-between md:mb-16">
-          <span className="font-display text-6xl leading-none text-zinc-800 md:text-8xl">{number}</span>
-          <span className="font-body text-xs uppercase tracking-[0.3em] text-zinc-500">{t(label)}</span>
+        <div className="mb-12 flex items-end justify-between gap-8 border-b border-subtle pb-8 md:mb-16 md:pb-10">
+          <span
+            className="font-display text-5xl leading-none text-zinc-800/90 md:text-7xl lg:text-8xl"
+            aria-hidden
+          >
+            {number}
+          </span>
+          <div className="flex flex-col items-end gap-2">
+            <span className="section-eyebrow text-accent/80">{t(label)}</span>
+            <span className="hidden h-px w-12 bg-accent/50 md:block" aria-hidden />
+          </div>
         </div>
         {children}
       </div>

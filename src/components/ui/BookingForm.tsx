@@ -15,10 +15,7 @@ export function BookingForm() {
       <p className="font-body text-base leading-relaxed text-zinc-400">
         {t({ en: 'Book your appointment online through our dedicated booking system.', vi: 'Đặt lịch hẹn trực tuyến qua hệ thống đặt lịch chuyên dụng của chúng tôi.' })}
       </p>
-      <button
-        onClick={handleBookNow}
-        className="w-full border-2 border-yellow-600 bg-transparent px-8 py-4 font-body text-xs uppercase tracking-[0.25em] text-yellow-600 transition-colors hover:border-yellow-500 hover:text-yellow-500 md:w-auto"
-      >
+      <button type="button" onClick={handleBookNow} className="btn-primary w-full md:w-auto">
         {t(content.contact.cta)}
       </button>
     </div>

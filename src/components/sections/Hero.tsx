@@ -6,8 +6,10 @@ import { useScrollReady } from '../../context/LenisContext'
 import { gsap } from '../../lib/gsap'
 import { mediaPath } from '../../lib/mediaPath'
 
+const introEase = 'power3.out'
+
 export function Hero() {
-  const { t } = useLanguage()
+  const { t, locale } = useLanguage()
   const sectionRef = useRef<HTMLElement>(null)
   const imageRef = useRef<HTMLDivElement>(null)
   const glowRef = useRef<HTMLDivElement>(null)
@@ -39,8 +41,26 @@ export function Hero() {
     return () => ctx.revert()
   }, [scrollReady])
 
+  useEffect(() => {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (!scrollReady || prefersReducedMotion || !contentRef.current) return
+
+    const items = contentRef.current.querySelectorAll('[data-hero-intro]')
+    if (items.length === 0) return
+
+    const ctx = gsap.context(() => {
+      gsap.fromTo(
+        items,
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 1.1, stagger: 0.1, ease: introEase, delay: 0.15 },
+      )
+    }, contentRef)
+
+    return () => ctx.revert()
+  }, [scrollReady])
+
   return (
-    <section ref={sectionRef} className="hero relative h-screen min-h-[700px] overflow-hidden bg-base">
+    <section ref={sectionRef} className="hero relative h-screen min-h-[100svh] overflow-hidden bg-base">
       <div ref={glowRef} className="pointer-events-none absolute inset-0 glow-hero will-change-transform" />
 
       <div ref={imageRef} className="absolute inset-0 will-change-transform">
@@ -58,22 +78,27 @@ export function Hero() {
         className="relative z-10 flex h-full flex-col justify-end px-6 pb-16 md:items-end md:px-12 md:pb-24 lg:px-20"
       >
         <div className="ml-auto max-w-xl text-right md:max-w-2xl">
-          <p className="mb-3 font-body text-xs uppercase tracking-[0.35em] text-zinc-400">
+          <p data-hero-intro className="section-eyebrow mb-4 text-zinc-500">
             {t(content.hero.subtitle)}
           </p>
-          <h1 className="font-display text-5xl leading-[0.95] tracking-[0.08em] text-zinc-100 md:text-7xl lg:text-8xl">
+          <h1
+            data-hero-intro
+            className="font-display text-[clamp(2.75rem,8vw,6rem)] leading-[0.92] tracking-[0.06em] text-zinc-50"
+          >
             {content.brand.name}
           </h1>
-          <p className="mt-2 font-display text-lg italic tracking-wide text-zinc-300 md:text-xl">
+          <p data-hero-intro className="mt-3 font-display text-lg italic tracking-wide text-zinc-300 md:text-xl">
             {content.brand.studio}
           </p>
-          <p className="mt-6 max-w-md font-body text-sm leading-relaxed text-zinc-400 md:ml-auto md:text-base">
+          <p data-hero-intro className="section-lead mt-8 max-w-md md:ml-auto">
             {t(content.hero.tagline)}
           </p>
         </div>
 
-        <div className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-zinc-500">
-          <span className="font-body text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+        <div className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-2 text-zinc-600">
+          <span className="section-eyebrow text-[9px]">
+            {locale === 'vi' ? 'Cuộn' : 'Scroll'}
+          </span>
           <ChevronDown size={18} className="scroll-hint" />
         </div>
       </div>

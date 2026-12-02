@@ -95,6 +95,7 @@ Mapping V04/V06/V09 (từ folder, tên A→Z): `IMG_2858.mov`, `IMG_3036.MOV`, `
 - **Ảnh:** `mediaPath()` trong `src/lib/mediaPath.ts` cho path `public/`.
 - **Reduced motion:** `prefers-reduced-motion` — Lookbook grid thay vì pin ngang; tôn trọng trong section effects.
 - **Scope:** diff nhỏ, khớp style dark editorial (`index.css` tokens zinc/base).
+- **UI utilities:** `section-title`, `section-lead`, `section-eyebrow`, `btn-primary`, `image-frame`, `achievement-card`, `py-section` — ưu tiên dùng thay vì zinc một mình.
 - **Git (Windows):** nếu lỗi safe.directory:  
   `git -c safe.directory=D:/download/TrangTranProfessionalHairStylist ...`
 

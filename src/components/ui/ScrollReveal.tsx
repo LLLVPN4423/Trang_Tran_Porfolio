@@ -24,17 +24,17 @@ export function ScrollReveal({ children, delay = 0, className = '' }: ScrollReve
     const ctx = gsap.context(() => {
       gsap.fromTo(
         ref.current,
-        { opacity: 0, y: 36 },
+        { opacity: 0, y: 28 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.85,
+          duration: 1,
           delay,
           ease: 'power3.out',
           scrollTrigger: {
             trigger: ref.current,
-            start: 'top 88%',
-            toggleActions: 'play none none reverse',
+            start: 'top 90%',
+            once: true,
           },
         },
       )

@@ -17,14 +17,14 @@ export function About() {
             <ParallaxImage
               src={mediaPath(content.about.portrait)}
               alt="Trang Tran"
-              className="relative aspect-[3/4] bg-zinc-900"
+              className="image-frame relative aspect-[3/4]"
               speed={0.12}
             />
             {content.about.secondaryImage && (
               <ParallaxImage
                 src={mediaPath(content.about.secondaryImage)}
                 alt="Trang Tran — Trang Tran Hair"
-                className="relative aspect-[16/10] bg-zinc-900"
+                className="image-frame relative aspect-[16/10]"
                 speed={0.08}
               />
             )}
@@ -33,15 +33,11 @@ export function About() {
 
         <div className="flex flex-col justify-center">
           <ScrollReveal>
-            <h2 className="font-display text-4xl leading-tight text-zinc-100 md:text-5xl lg:text-6xl">
-              {t(content.about.heading)}
-            </h2>
+            <h2 className="section-title">{t(content.about.heading)}</h2>
           </ScrollReveal>
 
           <ScrollReveal delay={0.1}>
-            <p className="mt-8 font-body text-base leading-relaxed text-zinc-400 md:text-lg">
-              {t(content.about.bio)}
-            </p>
+            <p className="section-lead mt-8">{t(content.about.bio)}</p>
           </ScrollReveal>
 
           <ScrollReveal delay={0.2}>
@@ -85,7 +81,7 @@ export function About() {
                 {content.about.achievements.map((achievement) => (
                   <div
                     key={achievement.title.en}
-                    className="rounded-lg border border-zinc-800 bg-zinc-900/50 p-5 transition-colors hover:border-zinc-700"
+                    className="achievement-card"
                   >
                     <div className="flex items-start gap-3">
                       <span className="text-2xl">{achievement.icon}</span>

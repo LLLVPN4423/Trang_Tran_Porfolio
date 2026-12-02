@@ -161,15 +161,9 @@ export function SalonTour() {
       <SectionWrapper id="tour" number="02" label={content.salonTour.sectionLabel} elevated>
         <ScrollReveal>
           <div className="max-w-2xl">
-            <h2 className="font-display text-4xl text-zinc-100 md:text-5xl lg:text-6xl">
-              {t(content.salonTour.heading)}
-            </h2>
-            <p className="mt-2 font-body text-sm uppercase tracking-[0.25em] text-zinc-500">
-              {t(content.salonTour.subheading)}
-            </p>
-            <p className="mt-6 font-body text-base leading-relaxed text-zinc-400">
-              {t(content.salonTour.description)}
-            </p>
+            <h2 className="section-title">{t(content.salonTour.heading)}</h2>
+            <p className="section-eyebrow mt-3 text-zinc-600">{t(content.salonTour.subheading)}</p>
+            <p className="section-lead mt-6">{t(content.salonTour.description)}</p>
             {!reducedMotion && (
               <p className="mt-4 font-body text-xs uppercase tracking-[0.2em] text-zinc-600">
                 {t({ en: 'Scroll down to enter the tour', vi: 'Cuộn xuống để vào tour' })}

@@ -79,12 +79,8 @@ export function Lookbook() {
       <SectionWrapper id="work" number="03" label={content.lookbook.sectionLabel}>
         <ScrollReveal>
           <div className="max-w-2xl">
-            <h2 className="font-display text-4xl text-zinc-100 md:text-5xl lg:text-6xl">
-              {t(content.lookbook.heading)}
-            </h2>
-            <p className="mt-6 font-body text-base leading-relaxed text-zinc-400">
-              {t(content.lookbook.description)}
-            </p>
+            <h2 className="section-title">{t(content.lookbook.heading)}</h2>
+            <p className="section-lead mt-6">{t(content.lookbook.description)}</p>
             {contentStats.lookbook.reserved > 0 && (
               <p className="mt-4 font-body text-xs uppercase tracking-[0.2em] text-zinc-600">
                 {t({ en: 'Portfolio slots', vi: 'Slot portfolio' })}: {contentStats.lookbook.filled}/

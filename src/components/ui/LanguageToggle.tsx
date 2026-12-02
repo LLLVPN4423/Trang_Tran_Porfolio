@@ -4,12 +4,16 @@ export function LanguageToggle() {
   const { locale, setLocale } = useLanguage()
 
   return (
-    <div className="flex items-center gap-1 rounded-full border border-zinc-700 bg-zinc-900/80 p-1 font-body text-xs backdrop-blur-sm">
+    <div
+      className="flex items-center gap-0.5 rounded-sm border border-subtle bg-elevated/80 p-0.5 font-body text-[10px] backdrop-blur-sm"
+      role="group"
+      aria-label="Language"
+    >
       <button
         type="button"
         onClick={() => setLocale('en')}
-        className={`rounded-full px-3 py-1 transition-colors ${
-          locale === 'en' ? 'bg-zinc-200 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'
+        className={`rounded-sm px-3 py-1.5 tracking-wider transition-colors ${
+          locale === 'en' ? 'bg-accent/20 text-accent' : 'text-zinc-500 hover:text-zinc-200'
         }`}
       >
         EN
@@ -17,8 +21,8 @@ export function LanguageToggle() {
       <button
         type="button"
         onClick={() => setLocale('vi')}
-        className={`rounded-full px-3 py-1 transition-colors ${
-          locale === 'vi' ? 'bg-zinc-200 text-zinc-950' : 'text-zinc-400 hover:text-zinc-200'
+        className={`rounded-sm px-3 py-1.5 tracking-wider transition-colors ${
+          locale === 'vi' ? 'bg-accent/20 text-accent' : 'text-zinc-500 hover:text-zinc-200'
         }`}
       >
         VI
