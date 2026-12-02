@@ -73,7 +73,7 @@ export function Navbar() {
               </button>
             ))}
           <button type="button" onClick={() => scrollTo('contact')} className="nav-cta">
-            {t(content.contact.cta)}
+            {t({ en: 'Book now', vi: 'Đặt lịch' })}
           </button>
           <LanguageToggle />
         </div>

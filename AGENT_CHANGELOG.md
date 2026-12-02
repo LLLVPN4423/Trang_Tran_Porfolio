@@ -17,7 +17,7 @@ Ghi **ngắn gọn** mỗi lần agent/user thay đổi có ý nghĩa. Mục m�
 ### 2026-12-03 — Premium polish v2 (cards, About, nav CTA)
 - **Việc làm:** Work cards editorial; About gọn 1 reveal + sticky ảnh; chips social; nav CTA đặt lịch; surface booking; grain hero; modal/contact polish.
 - **File:** `index.css`, `About.tsx`, `LookbookCard.tsx`, `Navbar.tsx`, `SocialLinks.tsx`, `BookingForm.tsx`, `VideoModal.tsx`, `Hero.tsx`, `Lookbook.tsx`, `useActiveSection.ts`, `index.html`
-- **Deploy/commit:** chưa push
+- **Deploy/commit:** `03b60fb` (pushed `main`)
 
 ### 2026-12-02 — Premium UI pass (design system, nav, motion)
 - **Việc làm:** Hệ thống typography/spacing (`section-title`, `btn-primary`, …); Lenis-aware scroll + active nav; thanh tiến độ; hero intro; CTA vàng → gold accent; gỡ `framer-motion`.
