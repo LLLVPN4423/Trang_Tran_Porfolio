@@ -1,11 +1,14 @@
 # Trang Tran Hair — Portfolio
 
-Single-page portfolio for **Trang Tran** / **Trang Tran Hair** (Sóc Trăng, Vietnam): editorial styling, salon tour, video lookbook, and online booking.
+Editorial single-page portfolio for **Trang Tran** / **Trang Tran Hair** (Sóc Trăng, Vietnam): parallax hero, salon tour, Drive video lookbook, bilingual EN/VI, and booking CTA to the salon commerce site.
 
 **Live:** [trang-tran-portfolio.vercel.app](https://trang-tran-portfolio.vercel.app)  
-**Repository:** [github.com/LLLVPN4423/Trang_Tran_Porfolio](https://github.com/LLLVPN4423/Trang_Tran_Porfolio)
+**Repository:** [github.com/LLLVPN4423/Trang_Tran_Porfolio](https://github.com/LLLVPN4423/Trang_Tran_Porfolio)  
+**Salon platform (separate):** [trangtran-hair.pages.dev](https://trangtran-hair.pages.dev/) · [Trang_Tran_Web](https://github.com/LLLVPN4423/Trang_Tran_Web)
 
 **AI / Cursor agents:** read [`AGENTS.md`](./AGENTS.md) first; log meaningful changes in [`AGENT_CHANGELOG.md`](./AGENT_CHANGELOG.md).
+
+**Built by:** [Ly Thanh Loi — Digital Archive](https://ly-thanh-loi-porfolio.vercel.app/)
 
 ---
 
