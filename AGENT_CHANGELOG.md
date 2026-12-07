@@ -14,6 +14,11 @@ Ghi **ngắn gọn** mỗi lần agent/user thay đổi có ý nghĩa. Mục m�
 
 ---
 
+### 2026-12-08 — Cập nhật README và mô tả GitHub
+- **Việc làm:** README khớp sản phẩm hiện tại (Trang Tran Hair, sections, stack, không Framer); `gh repo edit` description + topics.
+- **File:** `README.md`
+- **Deploy/commit:** (sau push)
+
 ### 2026-12-03 — Premium polish v2 (cards, About, nav CTA)
 - **Việc làm:** Work cards editorial; About gọn 1 reveal + sticky ảnh; chips social; nav CTA đặt lịch; surface booking; grain hero; modal/contact polish.
 - **File:** `index.css`, `About.tsx`, `LookbookCard.tsx`, `Navbar.tsx`, `SocialLinks.tsx`, `BookingForm.tsx`, `VideoModal.tsx`, `Hero.tsx`, `Lookbook.tsx`, `useActiveSection.ts`, `index.html`
